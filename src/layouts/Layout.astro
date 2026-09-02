@@ -5,12 +5,15 @@ import Footer from "../components/Footer.astro";
 import Navbar from "../components/Navbar.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 // import "../styles/global.css";
-const baseUrl = import.meta.env.BASE_URL;
+// const baseUrl = import.meta.env.BASE_URL;
+const baseUrl = "https://animation.juanlucastro.com";
+
 ---
 
 <!doctype html>
 <html lang="en" class="dark !scroll-smooth">
   <head>
+    <GoogleAnalytics />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <link rel="icon" type="image/svg+xml" href=`${baseUrl}/favicon.ico` />
@@ -20,7 +23,6 @@ const baseUrl = import.meta.env.BASE_URL;
       content="Freelance Motion Designer, Animator and Illustrator based in Barcelona. Experienced in Animations, TV, Social Media, Events or Explainer Videos.">
     <title>Juanlu Castro - Animation</title>
   </head>
-  <GoogleAnalytics/>
   <body class="bg-zinc-900 text-zinc-100 overflow-x-hidden">
     <div
       class=" items-center min-h-screen flex flex-col justify-between w-full"
