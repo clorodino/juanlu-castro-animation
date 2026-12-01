@@ -3,7 +3,6 @@ import Projects from "../components/Projects.astro";
 import Layout from "../layouts/Layout.astro";
 import VideoModal from '../components/VideoModal.astro';
 import BackToTop from "../components/BackToTop.astro";
-import Section from "../components/Section.astro";
 ---
 
 <Layout>
@@ -23,7 +22,8 @@ import Section from "../components/Section.astro";
       videoUrl="https://framerate.tv/watch/d542eaa4-f06d-42c9-9fe4-66ec6d748cf9"
     />
   </div>
-  <Section />
-  <Projects />
+  <section id="work" >
+    <Projects />
+  </section>
   <BackToTop />
 </Layout>
